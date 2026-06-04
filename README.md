@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  A Software Engineering Technology student and <b>Database Administrator</b> for the X-Force team. I focus on building robust scalable systems and seamless mobile experiences. Currently developing <b>PondasiKita</b>.
+  A tech enthusiast deeply fascinated by the digital world. Currently an undergraduate student at <b>Politeknik Negeri Subang</b> in the Department of ICT, majoring in <b>Software Engineering Technology (TRPL)</b>. I am currently developing <b><a href="https://pondasikita.com" target="_blank">PondasiKita.com</a></b>.
 </p>
 
 ---
